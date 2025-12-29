@@ -1,0 +1,11 @@
+
+.top-bar {
+  background-color: #0B1D38;
+}
+
+.nav-link.active, .nav-link:hover {
+  color: #4a2acd !important; 
+}
+.card {
+  height: 100%;
+}
